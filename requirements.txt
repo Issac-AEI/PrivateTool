@@ -1,0 +1,4 @@
+wmi
+pyside6
+ttkbootstrap
+loguru

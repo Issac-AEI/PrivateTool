@@ -1,0 +1,18 @@
+# Python缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 编译文件
+*.spec
+*.exe
+*.dll
+
+# 日志文件
+*.log
+
+# 其他
+.env
+.idea/
+.vscode/
+.venv/
